@@ -1,0 +1,21 @@
+# Core dependencies for PubMed-based In Vivo Gene Delivery Literature Analysis Pipeline
+
+# Biopython for PubMed API access
+biopython>=1.81
+
+# OpenAI API client (if using GPT analysis in future)
+openai>=1.0.0
+
+# Standard library dependencies (usually included with Python)
+# csv, json, time, datetime, os, dataclasses, typing, concurrent.futures
+
+# Optional: Additional utilities for enhanced functionality
+# pandas>=1.5.0  # For advanced data manipulation
+# numpy>=1.24.0  # For numerical operations
+# matplotlib>=3.6.0  # For data visualization
+# seaborn>=0.12.0  # For statistical visualization
+
+# Development dependencies (optional)
+# pytest>=7.0.0  # For testing
+# black>=22.0.0  # For code formatting
+# flake8>=5.0.0  # For linting
